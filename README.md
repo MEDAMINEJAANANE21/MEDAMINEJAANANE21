@@ -67,5 +67,5 @@ Je recherche une **alternance d'un an à partir du 01/09/2027**.
 ## Me contacter
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-amine-jaanane/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ton.email@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://mohamed-amine-jaanane.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Mohamed-Amine.Jaanane@etu.univ-grenoble-alpes.fr)
+[![Portfolio](https://img.shields.io/badge/Portfolio-15262E?style=for-the-badge&logo=githubpages&logoColor=white)](https://medaminejaanane21.github.io)
