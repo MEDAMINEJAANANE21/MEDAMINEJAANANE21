@@ -8,6 +8,17 @@
 
 Je recherche une **alternance d'un an à partir du 01/09/2027**.
 
+## Projets en ligne
+
+| Projet | Description | Stack | Démo | Code |
+|---|---|---|---|---|
+| **CyberCommandes** | Planification et optimisation des tournées de livraison | Angular · Spring Boot · Java | [Ouvrir](https://cybercommandes.onrender.com) | [GitHub](https://github.com/MEDAMINEJAANANE21/pi-2025-2026-groupe-7) |
+| **Wydad AC** | Site de supporters : boutique, panier, adhésion, espace admin | Angular · Spring Boot · PostgreSQL | [Ouvrir](https://clubfoot.onrender.com) | [GitHub](https://github.com/MEDAMINEJAANANE21/Projet-ClubFoot) |
+| **M3alem.ma** | Réservation de services à domicile (plombier, électricien…) | Node.js · Express · MongoDB · Vite | [Ouvrir](https://m3alem.onrender.com) | [GitHub](https://github.com/MEDAMINEJAANANE21/m3alem) |
+| **Cabinet Infirmier** | Modélisation XML d'un cabinet de soins, rendu en XSLT | XML · XSD · XSLT | [Ouvrir](https://medaminejaanane21.github.io/CabinetInfirmier/) | [GitHub](https://github.com/MEDAMINEJAANANE21/CabinetInfirmier) |
+
+> Hébergement gratuit : si une démo est en veille, le premier chargement prend environ une minute.
+
 ## Ce que je fais
 
 - Développement web
