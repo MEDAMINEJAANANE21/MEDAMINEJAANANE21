@@ -97,6 +97,7 @@ Mon portfolio : **[medaminejaanane21.github.io](https://medaminejaanane21.github
 | **Wydad AC** | Site de supporters : boutique, panier, adhésion, espace admin | Angular · Spring Boot · PostgreSQL | [Ouvrir](https://clubfoot.onrender.com) | [GitHub](https://github.com/MEDAMINEJAANANE21/Projet-ClubFoot) |
 | **M3alem.ma** | Réservation de services à domicile (plombier, électricien…) | Node.js · Express · MongoDB · Vite | [Ouvrir](https://m3alem.onrender.com) | [GitHub](https://github.com/MEDAMINEJAANANE21/m3alem) |
 | **Cabinet Infirmier** | Modélisation XML d'un cabinet de soins, rendu en XSLT | XML · XSD · XSLT | [Ouvrir](https://medaminejaanane21.github.io/CabinetInfirmier/) | [GitHub](https://github.com/MEDAMINEJAANANE21/CabinetInfirmier) |
+| **Memory Game** | Jeu web : 20 salles à ouvrir en 10 coups, 5 mini-jeux, sauvegarde XML | JavaScript · XML · XSD · XSLT | [Jouer](https://medaminejaanane21.github.io/memory-game/) | [GitHub](https://github.com/MEDAMINEJAANANE21/memory-game) |
 
 > Hébergement gratuit : si une démo est en veille, le premier chargement prend environ une minute.
 
