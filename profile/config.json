@@ -1,0 +1,94 @@
+{
+  "username": "MEDAMINEJAANANE21",
+  "fullName": "Mohamed Amine Jaanane",
+  "headerLines": ["MOHAMED", "AMINE"],
+  "role": "Développeur Java / Spring Boot · M1 MIAGE à l'UGA",
+  "location": "Grenoble, France",
+  "avatar": { "file": "avatar.png", "crop": { "left": 0.05, "top": 0.055, "size": 0.9 } },
+  "intro": "Je recherche une **alternance de 12 mois pour mon M2**, dès **septembre 2027** (ou plus tôt), à Grenoble et dans les environs.<br>Mon portfolio : **[medaminejaanane21.github.io](https://medaminejaanane21.github.io)** (CV et calendrier de l'alternance à télécharger).",
+  "about": [
+    { "message": "cherche une alternance M2 de 12 mois à Grenoble", "date": "dès sept. 2027" },
+    { "message": "backend C# / .NET en alternance chez DEF SYSTEMES", "date": "depuis sept. 2026" },
+    { "message": "M1 MIAGE à l'Université Grenoble Alpes", "date": "2026 – 2027" },
+    { "message": "stage DEF SYSTEMES : migration VB6 vers C# automatisée à 95 %", "date": "juin – août 2026" },
+    { "message": "L3 MIAGE validée à l'Université Grenoble Alpes", "date": "juin 2026" },
+    { "message": "stage full stack Angular / Django chez Marsa Maroc", "date": "juin – juil. 2025" },
+    { "message": "L3 MIAGE mention Très Bien à l'EMSI Casablanca", "date": "juin 2025" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Django", "icon": "django" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub Actions", "icon": "githubactions" }
+  ],
+  "stats": ["commits", "activeDays", "repos", "languages", "pullRequests"],
+  "excludedLanguages": ["HTML", "CSS", "SCSS", "Dockerfile", "Makefile"],
+  "projects": [
+    {
+      "name": "CyberCommandes",
+      "url": "https://github.com/MEDAMINEJAANANE21/pi-2025-2026-groupe-7",
+      "demo": "https://cybercommandes.onrender.com",
+      "description": "Planification et optimisation des tournées de livraison",
+      "language": "Java",
+      "tags": ["Angular", "Spring Boot"]
+    },
+    {
+      "name": "Airport SI",
+      "url": "https://github.com/MEDAMINEJAANANE21/airport-si",
+      "demo": "https://medaminejaanane21.github.io/airport-si/",
+      "description": "Flotte, hangars, pistes et vols d'un aéroport, API en architecture hexagonale",
+      "language": "Kotlin",
+      "tags": ["Spring Boot", "PostgreSQL"]
+    },
+    {
+      "name": "Wydad AC",
+      "url": "https://github.com/MEDAMINEJAANANE21/Projet-ClubFoot",
+      "demo": "https://clubfoot.onrender.com",
+      "description": "Site de supporters : boutique, panier, adhésion, espace admin",
+      "language": "Java",
+      "tags": ["Angular", "Spring Boot"]
+    },
+    {
+      "name": "M3alem.ma",
+      "url": "https://github.com/MEDAMINEJAANANE21/m3alem",
+      "demo": "https://m3alem.onrender.com",
+      "description": "Réservation de services à domicile (plombier, électricien…)",
+      "language": "JavaScript",
+      "tags": ["Node.js", "MongoDB"]
+    },
+    {
+      "name": "Cabinet Infirmier",
+      "url": "https://github.com/MEDAMINEJAANANE21/CabinetInfirmier",
+      "demo": "https://medaminejaanane21.github.io/CabinetInfirmier/",
+      "description": "Modélisation XML d'un cabinet de soins, rendu en XSLT",
+      "language": "XSLT",
+      "tags": ["XML", "XSD"]
+    },
+    {
+      "name": "Memory Game",
+      "url": "https://github.com/MEDAMINEJAANANE21/memory-game",
+      "demo": "https://medaminejaanane21.github.io/memory-game/",
+      "description": "Jeu web : 20 salles à ouvrir en 10 coups, 5 mini-jeux",
+      "language": "JavaScript",
+      "tags": ["XML", "XSLT"]
+    }
+  ],
+  "links": [
+    { "name": "Portfolio", "icon": "globe", "url": "https://medaminejaanane21.github.io" },
+    { "name": "LinkedIn", "icon": "briefcase", "url": "https://www.linkedin.com/in/mohamed-amine-jaanane/" },
+    { "name": "Email", "icon": "mail", "url": "mailto:Mohamed-Amine.Jaanane@etu.univ-grenoble-alpes.fr" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/MEDAMINEJAANANE21" }
+  ]
+}
