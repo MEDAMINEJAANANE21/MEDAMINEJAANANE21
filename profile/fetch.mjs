@@ -17,6 +17,7 @@ const QUERY = `
       repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC) {
         totalCount
         nodes {
+          name
           isFork
           stargazerCount
           languages(first: 20, orderBy: { field: SIZE, direction: DESC }) {
@@ -52,8 +53,10 @@ function sumLanguages(repositories) {
   return totals;
 }
 
-function toProfileData(user) {
+function toProfileData(user, login) {
   const ownRepositories = user.repositories.nodes.filter((repository) => !repository.isFork);
+  // The card generator itself would otherwise inflate the JavaScript share.
+  const projects = ownRepositories.filter((repository) => repository.name.toLowerCase() !== login.toLowerCase());
   const { totalCommitContributions, contributionCalendar } = user.contributionsCollection;
   return {
     commits: totalCommitContributions,
@@ -62,7 +65,7 @@ function toProfileData(user) {
     stars: ownRepositories.reduce((total, repository) => total + repository.stargazerCount, 0),
     repos: user.repositories.totalCount,
     followers: user.followers.totalCount,
-    languages: sumLanguages(ownRepositories),
+    languages: sumLanguages(projects),
     days: contributionCalendar.weeks
       .flatMap((week) => week.contributionDays)
       .map((day) => ({ date: day.date, count: day.contributionCount })),
@@ -76,7 +79,7 @@ if (!token) {
 }
 
 const config = JSON.parse(await readFile(new URL('config.json', import.meta.url), 'utf8'));
-const data = toProfileData(await queryUser(config.username, token));
+const data = toProfileData(await queryUser(config.username, token), config.username);
 await mkdir(new URL('data/', import.meta.url), { recursive: true });
 await writeFile(new URL('data/github.json', import.meta.url), JSON.stringify(data, null, 2));
 console.log(`Données de ${config.username} enregistrées.`);
